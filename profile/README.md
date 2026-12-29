@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="../assets/banner.svg" alt="Alencar e Sociedade" width="100%">
-
+<br><br>
 <br>
 
 <a href="https://alencaresociedade.github.io/">
