@@ -58,9 +58,9 @@ python build.py
 
 ## Autoria
 
-**Adryan de Alencar**
+### **Adryan de Alencar**
 <br>
-Graduando em Ciências Sociais, interessado em antropologia, linguística, teoria política e sociologia.
+*Graduando em Ciências Sociais, interessado em antropologia, linguística, teoria política e sociologia.*
 
 ---
 
