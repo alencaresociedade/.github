@@ -2,8 +2,6 @@
 
 <img src="../assets/banner.svg" alt="Alencar e Sociedade" width="100%">
 
-# Alencar e Sociedade
-
 **Produção intelectual independente.**
 
 *Um espaço independente de investigação, reflexão e circulação de ideias.*
