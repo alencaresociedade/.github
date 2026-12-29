@@ -2,13 +2,10 @@
 
 <img src="../assets/banner.svg" alt="Alencar e Sociedade" width="100%">
 
-
-*Um espaço independente de investigação, reflexão e circulação de ideias.*
-
 <br>
 
 <a href="https://alencaresociedade.github.io/">
-  <img src="https://img.shields.io/badge/ACESSE_O_SITE-82341A?style=for-the-badge&logo=githubpages&logoColor=FFE3BA" alt="Acesse o site">
+  <img src="https://img.shields.io/badge/ACESSE_O_SITE-82341A?style=for-the-badge&logo=github&logoColor=FFE3BA&logoSize=auto" alt="Acesse o site">
 </a>
 
 <br>
