@@ -1,36 +1,43 @@
 # Alencar e Sociedade
 
-**Um espaço independente de produção intelectual, reflexão crítica e divulgação de conhecimento.**
+**Produção intelectual independente.**
 
-O **Alencar e Sociedade** é um projeto editorial independente idealizado por Adryan de Alencar, dedicado à produção e à circulação de textos sobre sociedade, cultura, política e diferentes áreas do conhecimento.
+Um espaço independente de investigação, reflexão e circulação de ideias.
 
-Partindo principalmente das Ciências Sociais, o projeto procura estabelecer diálogos entre disciplinas, perspectivas teóricas e experiências históricas, incentivando uma compreensão crítica dos fenômenos sociais.
+## Sobre o projeto
 
-## Objetivos
+O **Alencar e Sociedade** é um projeto editorial independente idealizado por Adryan de Alencar, dedicado à produção e à divulgação de textos sobre sociedade, cultura, política e diferentes áreas do conhecimento.
 
-- Produzir e divulgar ensaios, reflexões e comentários críticos.
-- Estabelecer diálogos interdisciplinares entre as Ciências Sociais e outras áreas do conhecimento.
-- Desenvolver um espaço independente de produção e circulação intelectual.
-- Aproximar a discussão acadêmica de uma linguagem acessível, sem abrir mão do rigor teórico.
+Partindo principalmente das Ciências Sociais, o projeto procura estabelecer diálogos entre disciplinas, perspectivas teóricas e experiências históricas. Seu propósito é construir um espaço de produção intelectual que incentive a reflexão crítica e a aproximação entre diferentes campos do conhecimento.
 
-## Organização
+## Áreas de interesse
 
-O projeto é organizado em diferentes áreas temáticas, permitindo a publicação de textos sobre assuntos diversos e suas respectivas relações.
+- Antropologia e sociologia;
+- Teoria política e pensamento social;
+- Linguística e filosofia da linguagem;
+- História das Ciências Sociais;
+- Cultura, sociedade e desigualdade;
+- Interdisciplinaridade e produção do conhecimento.
+
+## Produção editorial
+
+O projeto reúne ensaios, reflexões, comentários críticos e outras formas de produção textual. As publicações procuram preservar o rigor conceitual sem abandonar a acessibilidade da escrita.
 
 ## Tecnologias
-
-O site é desenvolvido com ferramentas de código aberto, utilizando:
 
 - Python
 - Markdown
 - Jinja2
 - HTML e CSS
+- Git
 
-## Acesse
+O site utiliza uma estrutura de geração estática desenvolvida em Python, com conteúdo em Markdown e templates Jinja2.
 
-🌐 **[Alencar e Sociedade](https://alencaresociedade.github.io/)**
+## Acesse o projeto
 
-## Autor
+[Alencar e Sociedade](https://alencaresociedade.github.io/)
+
+## Autoria
 
 **Adryan de Alencar**
 
@@ -38,4 +45,4 @@ Graduando em Ciências Sociais, interessado em antropologia, linguística, teori
 
 ---
 
-*Alencar e Sociedade — produção intelectual independente.*
+*Alencar e Sociedade — um projeto de produção e circulação intelectual.*
