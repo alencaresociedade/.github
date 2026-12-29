@@ -9,7 +9,6 @@
 </a>
 
 <br><br>
-<br>
 
 <img src="https://img.shields.io/badge/Python-82341A?style=flat-square&logo=python&logoColor=FFE3BA" alt="Python">
 <img src="https://img.shields.io/badge/Markdown-82341A?style=flat-square&logo=markdown&logoColor=FFE3BA" alt="Markdown">
