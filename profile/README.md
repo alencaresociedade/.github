@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Alencar e Sociedade" width="100%">
+<img src="../assets/banner.svg" alt="Alencar e Sociedade" width="100%">
 
 # Alencar e Sociedade
 
