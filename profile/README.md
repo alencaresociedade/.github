@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/ACESSE_O_SITE-82341A?style=for-the-badge&logo=github&logoColor=FFE3BA&logoSize=auto" alt="Acesse o site">
 </a>
 
+<br><br>
 <br>
 
 <img src="https://img.shields.io/badge/Python-82341A?style=flat-square&logo=python&logoColor=FFE3BA" alt="Python">
